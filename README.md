@@ -2,7 +2,7 @@
 
 A 30-day course for researchers using density functional theory to distinguish competing physical explanations. The running case is a pressure-driven distortion in a magnetic crystal. Each lesson pairs an original English lecture with three problems and worked solutions.
 
-[中文逐日课程表](COURSE.zh-CN.md) · [Editions and chapter references](READINGS.md)
+[Listen to lesson 1 in English](https://raw.githubusercontent.com/SodiumMonoxide/dft-physics-mechanisms/main/lessons/01/lecture.mp3) · [中文逐日课程表](COURSE.zh-CN.md) · [Editions and chapter references](READINGS.md)
 
 | Day | English lecture | Practice |
 |---:|---|---|
